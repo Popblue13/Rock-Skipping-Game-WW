@@ -13,9 +13,9 @@ var timer_handler : bool = false
 #Idk if I like this music. But it's music lol
 @onready var ww_game: Node2D = $".."
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Engine.time_scale = 2
 	timer.wait_time = 0.15
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
